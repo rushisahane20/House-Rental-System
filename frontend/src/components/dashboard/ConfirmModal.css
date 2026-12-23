@@ -1,0 +1,77 @@
+.confirm-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 180;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.25rem;
+  background-color: rgba(10, 22, 40, 0.6);
+  backdrop-filter: blur(3px);
+}
+
+.confirm-card {
+  position: relative;
+  width: 100%;
+  max-width: 430px;
+  background-color: var(--color-white);
+  border-radius: var(--radius-xl);
+  padding: 2rem;
+  text-align: center;
+  box-shadow: var(--shadow-lg);
+}
+
+.confirm-card__close {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  width: 32px;
+  height: 32px;
+  border-radius: var(--radius-full);
+  border: 1px solid var(--color-border);
+  background-color: var(--color-white);
+  color: var(--color-navy-900);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.confirm-card__icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 54px;
+  height: 54px;
+  border-radius: var(--radius-full);
+  background-color: #ffe4e6;
+  color: #be123c;
+  margin-bottom: 1rem;
+}
+
+.confirm-card h2 {
+  font-size: 1.25rem;
+  color: var(--color-navy-900);
+  margin-bottom: 0.5rem;
+}
+
+.confirm-card p {
+  font-size: 0.92rem;
+  color: var(--color-text-muted);
+  margin-bottom: 1.5rem;
+}
+
+.confirm-card__actions {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.75rem;
+}
+
+.confirm-card__danger-btn {
+  background-color: #e11d48;
+  color: var(--color-white);
+}
+
+.confirm-card__danger-btn:hover:not(:disabled) {
+  background-color: #be123c;
+}

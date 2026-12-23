@@ -1,0 +1,225 @@
+.prop-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.prop-form__section h3 {
+  font-size: 1.1rem;
+  font-weight: 800;
+  color: var(--color-navy-900);
+  margin-bottom: 1.25rem;
+}
+
+.prop-form__grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem 1.25rem;
+}
+
+.prop-form__grid--three {
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.prop-form__field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.38rem;
+}
+
+.prop-form__field--full {
+  grid-column: 1 / -1;
+}
+
+.prop-form__field label {
+  font-size: 0.84rem;
+  font-weight: 700;
+  color: var(--color-navy-900);
+}
+
+.prop-form__field input,
+.prop-form__field select,
+.prop-form__field textarea {
+  padding: 0.65rem 0.85rem;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--color-border-strong);
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  font-size: 0.92rem;
+  transition: border-color var(--transition-fast), background-color var(--transition-fast);
+}
+
+.prop-form__field input:focus,
+.prop-form__field select:focus,
+.prop-form__field textarea:focus {
+  outline: none;
+  background-color: var(--color-white);
+  border-color: var(--color-accent);
+  box-shadow: 0 0 0 3px rgba(13, 148, 136, 0.14);
+}
+
+.prop-form__amenities {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(170px, 1fr));
+  gap: 0.7rem;
+}
+
+.prop-form__amenity {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  padding: 0.68rem 0.85rem;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--color-border);
+  background-color: var(--color-bg);
+  font-size: 0.88rem;
+  font-weight: 500;
+  color: var(--color-text-secondary);
+  cursor: pointer;
+  transition: all var(--transition-fast);
+}
+
+.prop-form__amenity input {
+  accent-color: var(--color-accent);
+  width: 16px;
+  height: 16px;
+}
+
+.prop-form__amenity--active {
+  border-color: var(--color-accent);
+  background-color: var(--color-accent-soft);
+  color: var(--color-navy-900);
+  font-weight: 600;
+}
+
+.prop-form__img-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 1rem;
+}
+
+.prop-form__img-head h3 {
+  margin-bottom: 0;
+}
+
+.prop-form__img-head span {
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--color-accent);
+}
+
+.prop-form__dropzone {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.35rem;
+  padding: 2rem 1rem;
+  border: 2px dashed var(--color-border-strong);
+  border-radius: var(--radius-md);
+  background-color: var(--color-bg);
+  color: var(--color-navy-900);
+  cursor: pointer;
+  text-align: center;
+  transition: border-color var(--transition-fast), background-color var(--transition-fast);
+}
+
+.prop-form__dropzone:hover {
+  border-color: var(--color-accent);
+  background-color: var(--color-accent-soft);
+}
+
+.prop-form__dropzone svg {
+  color: var(--color-accent);
+}
+
+.prop-form__dropzone span {
+  font-size: 0.82rem;
+  color: var(--color-text-muted);
+}
+
+.prop-form__previews {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(115px, 1fr));
+  gap: 0.75rem;
+  margin-top: 1.15rem;
+}
+
+.prop-form__preview {
+  position: relative;
+  aspect-ratio: 4 / 3;
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+  border: 1px solid var(--color-border);
+}
+
+.prop-form__preview img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.prop-form__preview button {
+  position: absolute;
+  top: 5px;
+  right: 5px;
+  width: 24px;
+  height: 24px;
+  border-radius: var(--radius-full);
+  border: none;
+  background-color: rgba(15, 23, 42, 0.82);
+  color: var(--color-white);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.prop-form__preview button:hover {
+  background-color: #e11d48;
+}
+
+.prop-form__progress {
+  position: relative;
+  height: 28px;
+  border-radius: var(--radius-full);
+  background-color: var(--color-bg-alt);
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--color-navy-900);
+}
+
+.prop-form__progress-bar {
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  background-color: rgba(13, 148, 136, 0.28);
+  transition: width 150ms linear;
+}
+
+.prop-form__submit-row {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.prop-form__submit-btn {
+  height: 48px;
+  padding: 0 2rem;
+}
+
+@media (max-width: 780px) {
+  .prop-form__grid,
+  .prop-form__grid--three {
+    grid-template-columns: 1fr;
+  }
+
+  .prop-form__submit-btn {
+    width: 100%;
+  }
+}

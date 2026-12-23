@@ -1,0 +1,132 @@
+.booking-table-wrap {
+  background-color: var(--color-white);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  overflow-x: auto;
+  box-shadow: var(--shadow-xs);
+}
+
+.booking-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  font-size: 0.9rem;
+}
+
+.booking-table th {
+  padding: 0.95rem 1.15rem;
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--color-text-muted);
+  background-color: var(--color-bg);
+  border-bottom: 1px solid var(--color-border);
+  white-space: nowrap;
+}
+
+.booking-table td {
+  padding: 1rem 1.15rem;
+  border-bottom: 1px solid var(--color-border);
+  color: var(--color-text-secondary);
+  vertical-align: middle;
+}
+
+.booking-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.booking-table tbody tr:hover {
+  background-color: #f8fafc;
+}
+
+.booking-table__code {
+  font-family: monospace;
+  font-weight: 700;
+  color: var(--color-navy-900);
+  white-space: nowrap;
+}
+
+.booking-table__prop strong {
+  display: block;
+  color: var(--color-navy-900);
+  font-weight: 700;
+}
+
+.booking-table__prop span {
+  font-size: 0.8rem;
+  color: var(--color-text-muted);
+}
+
+.booking-table__rent {
+  font-weight: 700;
+  color: var(--color-navy-900);
+  white-space: nowrap;
+}
+
+.booking-table__actions {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.booking-table__btn {
+  padding: 0.42rem 0.75rem;
+  font-size: 0.8rem;
+}
+
+.booking-table__cancel-btn {
+  padding: 0.42rem 0.75rem;
+  font-size: 0.8rem;
+  background-color: #fff1f2;
+  color: #be123c;
+  border: 1px solid #fecdd3;
+}
+
+.booking-table__cancel-btn:hover:not(:disabled) {
+  background-color: #e11d48;
+  color: var(--color-white);
+  border-color: #e11d48;
+}
+
+.booking-table__cancel-btn:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+@media (max-width: 860px) {
+  .booking-table thead {
+    display: none;
+  }
+
+  .booking-table,
+  .booking-table tbody,
+  .booking-table tr,
+  .booking-table td {
+    display: block;
+    width: 100%;
+  }
+
+  .booking-table tr {
+    padding: 0.75rem 1rem;
+    border-bottom: 1px solid var(--color-border);
+  }
+
+  .booking-table td {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+    padding: 0.45rem 0;
+    border-bottom: none;
+    text-align: right;
+  }
+
+  .booking-table td::before {
+    content: attr(data-label);
+    font-size: 0.78rem;
+    font-weight: 700;
+    color: var(--color-text-muted);
+    text-align: left;
+  }
+}

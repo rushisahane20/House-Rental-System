@@ -1,0 +1,252 @@
+.tenant-dash-shell {
+  min-height: 100vh;
+  display: flex;
+  background-color: var(--color-bg);
+}
+
+.tenant-dash-main {
+  flex: 1;
+  margin-left: 264px;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.tenant-dash-content {
+  flex: 1;
+  padding: 2rem;
+  max-width: 1320px;
+  width: 100%;
+  margin: 0 auto;
+}
+
+.dash-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 1.75rem;
+}
+
+.dash-welcome {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+  padding: 2rem 2.25rem;
+  border-radius: var(--radius-xl);
+  background: linear-gradient(
+    135deg,
+    var(--color-navy-950) 0%,
+    var(--color-navy-800) 65%,
+    #134e4a 100%
+  );
+  color: var(--color-white);
+  box-shadow: var(--shadow-md);
+}
+
+.dash-welcome h2 {
+  font-size: clamp(1.45rem, 2.5vw, 1.95rem);
+  font-weight: 800;
+  margin-bottom: 0.35rem;
+}
+
+.dash-welcome p {
+  font-size: 0.95rem;
+  color: #cbd5e1;
+}
+
+.dash-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.25rem;
+}
+
+.dash-card {
+  background-color: var(--color-white);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  padding: 1.65rem;
+  box-shadow: var(--shadow-xs);
+}
+
+.dash-section-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 1.25rem;
+}
+
+.dash-section-head h3 {
+  font-size: 1.15rem;
+  font-weight: 800;
+  color: var(--color-navy-900);
+}
+
+.dash-section-link {
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: var(--color-accent);
+}
+
+.dash-section-link:hover {
+  text-decoration: underline;
+}
+
+.dash-page-heading {
+  font-size: 1.55rem;
+  font-weight: 800;
+  color: var(--color-navy-900);
+  margin-bottom: 0.25rem;
+}
+
+.dash-page-sub {
+  font-size: 0.92rem;
+  color: var(--color-text-muted);
+}
+
+.dash-bookings-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+}
+
+.dash-saved-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.35rem;
+}
+
+.dash-empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 0.6rem;
+  padding: 2.75rem 1.5rem;
+  color: var(--color-text-muted);
+}
+
+.dash-empty svg {
+  color: var(--color-accent);
+  margin-bottom: 0.25rem;
+}
+
+.dash-empty h4 {
+  font-size: 1.1rem;
+  color: var(--color-navy-900);
+}
+
+.dash-empty p {
+  max-width: 420px;
+  font-size: 0.9rem;
+  margin-bottom: 0.5rem;
+}
+
+.dash-loading {
+  min-height: 45vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  color: var(--color-navy-900);
+  font-weight: 600;
+}
+
+.dash-error-banner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.9rem 1.15rem;
+  margin-bottom: 1.25rem;
+  border-radius: var(--radius-md);
+  background-color: #fff1f2;
+  border: 1px solid #fecdd3;
+  color: #be123c;
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+.settings-card {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.settings-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-bottom: 1.25rem;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.settings-row:last-child {
+  padding-bottom: 0;
+  border-bottom: none;
+}
+
+.settings-row__info {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.85rem;
+}
+
+.settings-row__info svg {
+  color: var(--color-accent);
+  margin-top: 2px;
+  flex-shrink: 0;
+}
+
+.settings-row__info strong {
+  display: block;
+  font-size: 0.95rem;
+  color: var(--color-navy-900);
+}
+
+.settings-row__info p {
+  font-size: 0.86rem;
+  color: var(--color-text-muted);
+}
+
+.settings-row input[type='checkbox'] {
+  width: 20px;
+  height: 20px;
+  accent-color: var(--color-accent);
+  cursor: pointer;
+}
+
+@media (max-width: 1220px) {
+  .dash-stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .dash-saved-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 1024px) {
+  .tenant-dash-main {
+    margin-left: 0;
+  }
+
+  .tenant-dash-content {
+    padding: 1.5rem 1.15rem;
+  }
+}
+
+@media (max-width: 680px) {
+  .dash-welcome {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 1.65rem 1.35rem;
+  }
+
+  .dash-stats-grid,
+  .dash-saved-grid {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,135 @@
+.booking-card-item {
+  display: flex;
+  align-items: center;
+  gap: 1.15rem;
+  padding: 1rem;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--color-border);
+  background-color: var(--color-white);
+  transition: box-shadow var(--transition-fast), border-color var(--transition-fast);
+}
+
+.booking-card-item:hover {
+  border-color: var(--color-accent-light);
+  box-shadow: var(--shadow-sm);
+}
+
+.booking-card-item__media {
+  width: 110px;
+  height: 82px;
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+  flex-shrink: 0;
+  background-color: var(--color-bg-alt);
+}
+
+.booking-card-item__media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.booking-card-item__body {
+  flex: 1;
+  min-width: 0;
+}
+
+.booking-card-item__top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin-bottom: 0.55rem;
+}
+
+.booking-card-item__top h3 {
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--color-navy-900);
+  margin-bottom: 0.2rem;
+}
+
+.booking-card-item__loc {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  font-size: 0.83rem;
+  color: var(--color-text-muted);
+}
+
+.booking-card-item__loc svg {
+  color: var(--color-accent);
+}
+
+.booking-card-item__meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1rem;
+  font-size: 0.82rem;
+  color: var(--color-text-secondary);
+}
+
+.booking-card-item__meta span {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+}
+
+.booking-card-item__meta strong {
+  color: var(--color-navy-900);
+  font-size: 0.92rem;
+}
+
+.booking-card-item__btn {
+  padding: 0.5rem 0.9rem;
+  font-size: 0.84rem;
+}
+
+/* Status Badges */
+.status-pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.25rem 0.7rem;
+  border-radius: var(--radius-full);
+  font-size: 0.75rem;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.status-pill--pending {
+  background-color: #fef3c7;
+  color: #b45309;
+}
+
+.status-pill--confirmed {
+  background-color: var(--color-accent-soft);
+  color: #0f766e;
+}
+
+.status-pill--rejected {
+  background-color: #ffe4e6;
+  color: #be123c;
+}
+
+.status-pill--cancelled {
+  background-color: #f1f5f9;
+  color: #475569;
+}
+
+@media (max-width: 720px) {
+  .booking-card-item {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .booking-card-item__media {
+    width: 100%;
+    height: 160px;
+  }
+
+  .booking-card-item__btn {
+    width: 100%;
+  }
+}

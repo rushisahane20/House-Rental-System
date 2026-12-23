@@ -1,0 +1,144 @@
+.req-card {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+  padding: 1.15rem;
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--color-border);
+  background-color: var(--color-white);
+  box-shadow: var(--shadow-xs);
+  transition: border-color var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+.req-card:hover {
+  border-color: var(--color-accent-light);
+  box-shadow: var(--shadow-sm);
+}
+
+.req-card__media {
+  width: 124px;
+  height: 92px;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  flex-shrink: 0;
+  background-color: var(--color-bg-alt);
+}
+
+.req-card__media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.req-card__body {
+  flex: 1;
+  min-width: 0;
+}
+
+.req-card__top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin-bottom: 0.45rem;
+}
+
+.req-card__code {
+  display: inline-block;
+  font-family: monospace;
+  font-size: 0.76rem;
+  font-weight: 700;
+  color: var(--color-accent);
+  margin-bottom: 0.15rem;
+}
+
+.req-card__top h3 {
+  font-size: 1.02rem;
+  font-weight: 700;
+  color: var(--color-navy-900);
+}
+
+.req-card__tenant {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.9rem;
+  font-size: 0.84rem;
+  color: var(--color-text-secondary);
+  margin-bottom: 0.55rem;
+}
+
+.req-card__tenant span {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+}
+
+.req-card__tenant svg {
+  color: var(--color-navy-700);
+}
+
+.req-card__meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.95rem;
+  font-size: 0.82rem;
+  color: var(--color-text-muted);
+}
+
+.req-card__meta span {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+}
+
+.req-card__meta strong {
+  color: var(--color-navy-900);
+  font-size: 0.9rem;
+}
+
+.req-card__actions {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+  flex-shrink: 0;
+}
+
+.req-card__btn,
+.req-card__reject-btn {
+  padding: 0.46rem 0.85rem;
+  font-size: 0.82rem;
+}
+
+.req-card__reject-btn {
+  background-color: #fff1f2;
+  color: #be123c;
+  border: 1px solid #fecdd3;
+}
+
+.req-card__reject-btn:hover {
+  background-color: #e11d48;
+  color: var(--color-white);
+  border-color: #e11d48;
+}
+
+@media (max-width: 820px) {
+  .req-card {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .req-card__media {
+    width: 100%;
+    height: 170px;
+  }
+
+  .req-card__actions {
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+
+  .req-card__btn,
+  .req-card__reject-btn {
+    flex: 1;
+  }
+}
